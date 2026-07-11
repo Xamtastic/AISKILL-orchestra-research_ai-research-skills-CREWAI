@@ -2,7 +2,21 @@
 
 **CrewAI - Multi-Agent Orchestration Framework** — Multi-agent orchestration framework for autonomous AI collaboration. Upgraded from a skill originally authored by @Orchestra-Research on GitHub.
 
-TODO: author a synopsis by hand before packaging -- never auto-extracted from source content. Recommended structure: what it does, when to reach for it, and why to trust this package (see the .aiskill spec's synopsis field). When converting a batch or cherry-picked list, every skill gets this same placeholder -- write each one's real synopsis afterward, same as capabilities/permissions.
+Covers CrewAI, a standalone multi-agent orchestration framework (no LangChain dependency)
+for building teams of autonomous AI agents that collaborate via defined roles, goals, and
+backstories -- supporting both autonomous "Crews" and event-driven "Flows", 50+ built-in
+tools, and short/long-term/entity memory. Covers role-based task delegation and
+sequential/hierarchical process execution, with guidance on when LangChain (general LLM
+apps), LangGraph (complex stateful cyclic workflows), or AutoGen (Microsoft ecosystem)
+fit a use case better.
+
+Reach for this whenever a multi-agent system with specialized, role-based agents needs
+building, or an existing single-agent workflow has grown complex enough to benefit from
+task delegation across collaborating agents.
+
+Converted from Orchestra-Research's AI-Research-SKILLs collection under an MIT license,
+verified against the Cup and Ring Registry -- its content is unmodified from the original
+author's instructions beyond the mechanical .aiskill packaging conversion.
 
 | | |
 |---|---|
@@ -24,9 +38,7 @@ Multi-agent orchestration framework for autonomous AI collaboration. Upgraded fr
 
 Before using this skill, ensure the following are available in the AI agent's environment:
 
-- Python 3.8 or later
-- [Add any pip packages, e.g. `pip install pyyaml weasyprint`]
-- [Add any system tools, e.g. `git`, `gh` CLI]
+- Python with `pip install crewai` (add `[tools]` for the 50+ built-in tools)
 
 ---
 
